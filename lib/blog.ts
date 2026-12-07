@@ -2966,6 +2966,84 @@ export const BLOG_POSTS: BlogPost[] = [
     }
   ]
 },
+  {
+  slug: "road-tax-and-registration-fees-for-evs-vs-petrol-cars-around",
+  title: "Road tax and registration fees for EVs vs petrol cars around the world",
+  excerpt: "Wondering how Australia's EV road costs stack up against the rest of the world? We break down registration fees, road user charges and tax policies for electric and petrol vehicles across key countries.",
+  date: "December 7, 2026",
+  readTime: "7 min read",
+  category: "Regulation",
+  tags: ["road tax", "registration fees", "EV costs", "petrol cars", "Australia", "road user charges", "electric vehicles", "international comparison"],
+  content: [
+    {
+      heading: "Why road tax for EVs is a hot topic right now",
+      body: "Governments around the world are grappling with a tricky problem. As more drivers switch from petrol to electric vehicles, the fuel excise revenue that traditionally funds road maintenance is shrinking fast. Petrol car drivers in most countries pay a hidden road contribution every time they fill up, baked into the price of fuel. EV drivers skip that entirely. So how are different countries closing the gap, and what does it mean for your wallet if you own or are considering an EV in Australia?"
+    },
+    {
+      heading: "How Australia handles EV road costs",
+      body: "Australia has taken a fairly direct approach. The federal government introduced a Road User Charge (RUC) for electric and hydrogen vehicles, which came into effect in mid-2023 after a High Court challenge temporarily delayed some state-level schemes. The charge is based on kilometres travelled, and drivers self-report their odometer readings annually when they renew registration. As of late 2026, the federal RUC sits at around 2.8 cents per kilometre for battery electric vehicles and 2.1 cents per kilometre for plug-in hybrids. On top of that, standard registration fees apply just as they do for petrol vehicles, varying by state and territory. New South Wales, Victoria, Queensland and other states each set their own base registration costs, so there is no single national figure. Stamp duty on the purchase price also applies in most states, though several jurisdictions now offer exemptions or concessions for EVs to encourage uptake."
+    },
+    {
+      heading: "A snapshot of road tax policies in other countries",
+      body: "It is worth looking at how other nations are handling the same challenge. The approaches vary enormously, from flat annual fees to per-kilometre charges to straight-up tax exemptions for EVs.",
+      table: {
+        headers: ["Country", "EV road tax approach", "Petrol car comparison"],
+        rows: [
+          ["Australia", "Federal RUC (~2.8c/km for BEV) plus standard rego", "Fuel excise ~48c/L included at the pump"],
+          ["United Kingdom", "EVs exempt from Vehicle Excise Duty until April 2025, now taxed at lowest rate", "Petrol cars pay VED based on CO2 emissions"],
+          ["United States", "Varies by state; many states charge annual EV fees of USD $100-$200", "Federal fuel tax ~18.4c/gallon; state taxes vary"],
+          ["Norway", "Annual weight-based fee; EVs previously fully exempt, partial charges now apply", "Petrol cars pay CO2-based annual tax"],
+          ["Germany", "EVs exempt from motor vehicle tax for 10 years from first registration", "Petrol cars pay tax based on engine size and emissions"],
+          ["New Zealand", "RUC per kilometre for EVs; petrol included in fuel levy", "Fuel levy ~70c/L covers road costs"],
+          ["Netherlands", "EVs pay reduced road tax (MRB); full rates phased in from 2026", "Petrol cars pay MRB based on weight"],
+          ["Singapore", "Annual road tax based on engine power output; EVs calculated on motor power", "Petrol cars pay similarly based on engine power"]
+        ]
+      }
+    },
+    {
+      heading: "Countries giving EVs a free ride (for now)",
+      body: "Several nations have used road tax exemptions as a deliberate tool to accelerate EV adoption. Germany has been one of the most generous, offering a 10-year exemption from motor vehicle tax for new EVs. Norway, long considered the global leader in EV adoption, historically gave electric vehicles a sweeping set of benefits including zero road tax, though it has gradually wound these back as EVs have become mainstream. The Netherlands offered heavily discounted road tax for EVs for years before beginning to phase in fuller rates from 2026 onward. The pattern is consistent: exemptions and discounts are introduced to kick-start the market, then rolled back once EVs reach a critical mass. Australia followed a similar arc, with stamp duty concessions in many states now being wound back as the market matures."
+    },
+    {
+      callout: {
+        type: "info",
+        text: "In Australia, you can use our EV vs Petrol calculator to factor in your state's current registration costs and the federal Road User Charge when comparing the true annual cost of owning an EV versus a petrol car. These charges can meaningfully affect your break-even point."
+      }
+    },
+    {
+      heading: "What Australian EV owners actually pay compared to petrol drivers",
+      body: "Let's put some rough numbers together for context. An average Australian driver travels about 13,000 kilometres per year. Here is how the road-related costs compare at a high level for a typical passenger vehicle.",
+      list: [
+        "Petrol car driver: Pays roughly $624 per year in federal fuel excise alone (based on ~1,300 litres at 48c/L excise), embedded in the fuel price.",
+        "BEV driver: Pays roughly $364 per year in federal RUC (13,000km at 2.8c/km), self-reported at rego renewal.",
+        "PHEV driver: Pays roughly $273 per year in federal RUC (13,000km at 2.1c/km) plus fuel excise on petrol used.",
+        "Registration fees: Broadly similar for both, though some states still offer modest rego discounts for low-emission vehicles.",
+        "Stamp duty: Many states have phased out or reduced EV concessions, so purchase costs are increasingly comparable."
+      ]
+    },
+    {
+      heading: "The road user charge debate: is it fair?",
+      body: "The introduction of per-kilometre charges for EVs has been controversial in Australia. Critics argue that slugging early EV adopters with extra fees discourages the very behaviour the government says it wants to encourage. Supporters say it is simply fair that all road users contribute to road maintenance costs regardless of what powers their vehicle. There is also a practical equity argument: wealthier households are more likely to own EVs, meaning that if EVs were permanently exempt from road contributions, lower-income petrol car owners would effectively be subsidising the roads used by higher-income EV owners. The international trend suggests Australia is not alone in moving toward per-kilometre or usage-based charges for EVs. New Zealand introduced its EV Road User Charge in 2024, and several US states have been rolling out similar systems. The question for Australian policymakers is how to set the rate fairly, keep compliance simple and avoid creating a disincentive to switch away from petrol."
+    },
+    {
+      heading: "Tips for Australian EV buyers thinking about ongoing costs",
+      body: "If you are comparing the total cost of ownership between an EV and a petrol car, road-related charges are a piece of the puzzle that is easy to overlook. Here are a few things worth keeping in mind.",
+      list: [
+        "Check your state's current stamp duty rules before you buy. Concessions vary significantly and change regularly.",
+        "Factor in the federal Road User Charge when calculating your annual EV running costs. At 2.8c/km, it adds up for high-kilometre drivers.",
+        "If you are a plug-in hybrid driver, remember you pay RUC on electric kilometres and fuel excise on petrol kilometres, so your actual charge depends on how you drive.",
+        "Watch for policy changes. Several states have flagged further adjustments to EV fee structures over the next few years.",
+        "Use a calculator that includes rego and RUC in its comparison, not just fuel and electricity costs, to get a true apples-to-apples picture."
+      ]
+    },
+    {
+      callout: {
+        type: "tip",
+        text: "Our EV vs Petrol calculator is updated regularly to reflect the latest federal RUC rates and state registration costs. Run your own numbers to see exactly how road charges affect the break-even point for your situation."
+      }
+    }
+  ]
+},
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
