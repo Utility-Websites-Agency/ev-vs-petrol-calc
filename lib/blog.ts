@@ -3044,6 +3044,76 @@ export const BLOG_POSTS: BlogPost[] = [
     }
   ]
 },
+  {
+  slug: "how-battery-replacement-costs-factor-into-the-long-term-ev-o",
+  title: "How battery replacement costs factor into the long-term EV ownership equation",
+  excerpt: "Battery replacement is one of the biggest question marks for Australian EV buyers. We break down what it actually costs, how likely you are to need one, and how to factor it into your total ownership sums.",
+  date: "December 14, 2026",
+  readTime: "7 min read",
+  category: "Tips",
+  tags: ["battery replacement", "EV costs", "long-term ownership", "Australia", "electric vehicles", "total cost of ownership"],
+  content: [
+    {
+      heading: "The battery question everyone asks",
+      body: "If you have ever mentioned buying an electric vehicle to a sceptical friend or family member, the response is almost guaranteed: 'But what about the battery replacement?' It is the go-to concern for anyone who is not yet sold on EVs, and honestly, it is a fair one to raise. A battery pack is the single most expensive component in an electric car, and understanding what a replacement actually costs, and whether you will ever need one, is essential to making an informed decision. This post cuts through the noise so you can run the real numbers for your situation."
+    },
+    {
+      heading: "What does an EV battery replacement actually cost in Australia?",
+      body: "Battery replacement costs vary significantly depending on the make, model, and whether you go through an authorised dealer or an independent specialist. As of late 2026, here is a rough guide to what Australians are seeing in the market.",
+      table: {
+        headers: ["Vehicle", "Battery capacity", "Estimated replacement cost (AUD)"],
+        rows: [
+          ["Tesla Model 3 (Standard Range)", "60 kWh", "$12,000 - $16,000"],
+          ["Tesla Model Y (Long Range)", "75 kWh", "$16,000 - $22,000"],
+          ["BYD Atto 3", "60.5 kWh", "$10,000 - $15,000"],
+          ["Hyundai IONIQ 6", "77.4 kWh", "$18,000 - $24,000"],
+          ["MG ZS EV", "50.3 kWh", "$9,000 - $13,000"],
+          ["Kia EV6 (Long Range)", "77.4 kWh", "$18,000 - $25,000"]
+        ]
+      }
+    },
+    {
+      callout: {
+        type: "info",
+        text: "These are estimates based on publicly available dealer quotes and community reports as of December 2026. Prices change as battery technology improves and economies of scale kick in. Always get a written quote from your manufacturer or a certified EV specialist before budgeting for a replacement."
+      }
+    },
+    {
+      heading: "How likely are you to actually need a replacement?",
+      body: "Here is the good news that often gets buried in the battery debate: the vast majority of EV owners never replace their battery pack during the time they own the car. Modern lithium-ion batteries are engineered for durability, and real-world data from high-mileage EVs is increasingly reassuring. Studies tracking Tesla vehicles have found that batteries typically retain around 90% of their original capacity after 250,000 kilometres. For most Australian drivers who cover 15,000 to 20,000 kilometres a year, that represents well over a decade of ownership before capacity loss becomes noticeable enough to affect everyday use. The vehicles most at risk of needing a replacement are those used for rideshare, taxis, or delivery work, where daily kilometres and charging cycles are far above average."
+    },
+    {
+      heading: "What the warranty actually covers",
+      body: "Every new EV sold in Australia comes with a manufacturer warranty on the battery pack. While the specifics differ by brand, most cover you for at least eight years or a set kilometre limit, and they guarantee the battery will not fall below a minimum capacity threshold, usually around 70% of original capacity. This is important because it means if your battery degrades faster than expected during the warranty period, the manufacturer must repair or replace it at no cost to you.",
+      list: [
+        "Tesla: 8 years or 160,000 to 240,000 km (varies by model), minimum 70% capacity retention",
+        "BYD: 8 years or 150,000 km, minimum 70% capacity retention",
+        "Hyundai and Kia: 8 years or 160,000 km, minimum 70% capacity retention",
+        "MG: 10 years or 200,000 km, minimum 70% capacity retention",
+        "Polestar: 8 years or 160,000 km, minimum 70% capacity retention",
+        "Mitsubishi Outlander PHEV: 8 years or 160,000 km on the battery components"
+      ]
+    },
+    {
+      heading: "How to factor battery risk into your long-term cost sums",
+      body: "When you are comparing the total cost of owning an EV against a petrol car over, say, 10 years, the honest approach is to assign a probability-weighted cost to battery replacement rather than assuming the worst-case scenario. If there is roughly a 10% chance you will need a replacement outside of warranty over a decade of average driving, the expected cost to include in your calculations is 10% of the replacement price, not the full amount. For example, if replacement costs $15,000, the expected cost to factor in is around $1,500 spread over 10 years, or about $150 per year. That is a very different picture to the 'EVs will cost you $15,000 extra' claim you sometimes see online. You can run these kinds of calculations directly on our cost comparison tool, which lets you model different replacement scenarios alongside your fuel savings, charging costs, and registration expenses."
+    },
+    {
+      callout: {
+        type: "tip",
+        text: "To reduce your real-world battery degradation, avoid regularly charging to 100% unless you need the full range. Most EV manufacturers recommend keeping daily charging between 20% and 80% for everyday use. This one habit alone can meaningfully extend the life of your battery pack."
+      }
+    },
+    {
+      heading: "The falling cost trajectory and what it means for buyers",
+      body: "One thing worth keeping in mind is that battery costs have been falling consistently and are expected to continue doing so. The batteries being installed in new EVs today are cheaper to manufacture than those from five years ago, and that trend flows through to replacement costs over time. If you buy an EV today and need a battery replacement in eight or ten years, the replacement cost at that point could be meaningfully lower than current quotes suggest. Some analysts expect battery pack costs to fall by another 30 to 40% by the mid-2030s as solid-state and next-generation chemistries reach commercial production. This is worth factoring into your thinking, though it is sensible to base your budget on today's prices rather than relying on future savings that are not yet guaranteed."
+    },
+    {
+      heading: "The bottom line for Australian buyers",
+      body: "Battery replacement is a real cost to understand, but it should not be the reason you rule out an EV. For most Australians driving average distances, the probability of needing an out-of-warranty replacement is low, the warranty protections are strong, and the savings on fuel and servicing typically outweigh the risk over a standard ownership period. The key steps are to check the specific warranty terms for the vehicle you are considering, understand your own annual mileage and how that compares to warranty kilometre caps, and use a proper total cost of ownership calculator rather than just comparing sticker prices. Our calculator at ev-vs-petrol-calc.com lets you plug in your real driving habits, local electricity rates, and petrol costs to get an honest picture of where you stand over one, five, or ten years of ownership."
+    }
+  ]
+},
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
