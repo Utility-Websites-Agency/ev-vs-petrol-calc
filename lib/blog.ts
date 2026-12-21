@@ -3114,6 +3114,90 @@ export const BLOG_POSTS: BlogPost[] = [
     }
   ]
 },
+  {
+  slug: "petrol-car-maintenance-costs-vs-electric-car-maintenance-cos",
+  title: "Petrol car maintenance costs vs electric car maintenance costs explained",
+  excerpt: "Wondering whether an electric car will actually save you money on maintenance? We break down the real ongoing costs of petrol and electric vehicles for Australian drivers.",
+  date: "December 21, 2026",
+  readTime: "7 min read",
+  category: "Tips",
+  tags: ["maintenance costs", "electric vehicles", "petrol cars", "running costs", "Australia", "EV savings"],
+  content: [
+    {
+      heading: "Why maintenance costs matter as much as the purchase price",
+      body: "When most Australians compare petrol and electric cars, they focus on the sticker price. That is understandable, but it only tells part of the story. The ongoing cost of keeping a car roadworthy can easily add tens of thousands of dollars over a vehicle's life. Understanding where those costs come from, and how they differ between petrol and electric cars, can help you make a smarter decision before you sign anything.",
+    },
+    {
+      heading: "What makes petrol car maintenance so expensive",
+      body: "A traditional internal combustion engine is a remarkably complex piece of machinery. It has hundreds of moving parts that wear against each other, heat up, cool down, and gradually degrade. That complexity means more things to service, more things to replace, and more opportunities for something to go wrong. Here are the main ongoing costs petrol car owners typically face:",
+      list: [
+        "Oil and filter changes every 10,000 to 15,000 km, costing roughly $80 to $250 per service depending on the car",
+        "Spark plug replacement every 30,000 to 100,000 km",
+        "Timing belt or chain service, often required between 60,000 and 100,000 km and can cost $500 to $1,500",
+        "Coolant flushes and top-ups",
+        "Air filter, fuel filter, and cabin filter replacements",
+        "Transmission fluid changes for automatic vehicles",
+        "Exhaust system repairs and catalytic converter maintenance",
+        "Brake pad and rotor replacements (more frequent than EVs due to friction braking)",
+      ],
+    },
+    {
+      heading: "What electric car maintenance actually looks like",
+      body: "Electric vehicles have far fewer moving parts than petrol cars. There is no combustion engine, no gearbox in the traditional sense, no exhaust, and no need for oil. This simplicity translates directly into fewer scheduled services and lower average maintenance bills. That said, EVs are not entirely maintenance-free. Here is what you can expect to spend money on:",
+      list: [
+        "Tyre rotations and replacements (similar to petrol cars, though heavier EVs may wear tyres faster)",
+        "Brake fluid checks and occasional changes",
+        "Cabin air filter replacements",
+        "Windscreen washer fluid top-ups",
+        "Annual safety checks and software updates",
+        "Battery health monitoring (usually covered under warranty for 8 to 10 years)",
+        "Wiper blade replacements",
+      ],
+    },
+    {
+      heading: "Side-by-side cost comparison",
+      body: "To give you a clearer picture, here is a rough annual maintenance cost comparison based on a mid-size vehicle driven around 15,000 km per year in Australia. These are estimates and will vary depending on the make, model, and where you get the work done.",
+      table: {
+        headers: ["Maintenance item", "Petrol car (annual est.)", "Electric car (annual est.)"],
+        rows: [
+          ["Scheduled servicing", "$300 to $600", "$150 to $300"],
+          ["Oil and filter changes", "$100 to $250", "$0"],
+          ["Brake system (pads, rotors)", "$200 to $500", "$80 to $200"],
+          ["Tyres", "$300 to $600", "$350 to $700"],
+          ["Filters (air, fuel, cabin)", "$80 to $200", "$30 to $80"],
+          ["Unexpected repairs", "$300 to $1,000+", "$100 to $500"],
+          ["Total estimated annual cost", "$1,280 to $3,150", "$710 to $1,780"],
+        ],
+      },
+    },
+    {
+      callout: {
+        type: "info",
+        text: "Australian EV owners save an average of $1,000 to $1,500 per year on maintenance compared to petrol car owners, according to estimates from the Electric Vehicle Council. Over a 10-year ownership period, that is a potential saving of $10,000 to $15,000 before you even factor in fuel savings.",
+      },
+    },
+    {
+      heading: "The battery question everyone asks",
+      body: "One of the biggest concerns Australians raise about electric cars is the battery. What happens when it degrades? Will it cost a fortune to replace? These are fair questions. EV batteries do lose some capacity over time, but modern battery technology has improved significantly. Most manufacturers offer battery warranties of 8 years or 160,000 km, whichever comes first. Real-world data suggests that most EV batteries retain around 80 to 90 per cent of their capacity after 8 years of normal use. If a battery does need replacing outside of warranty, costs have dropped dramatically and are expected to continue falling as the technology matures. For most Australian drivers, battery replacement within a typical 10 to 15 year ownership period is unlikely to be necessary.",
+    },
+    {
+      heading: "Brakes last longer on electric cars, and here is why",
+      body: "One often overlooked saving with electric vehicles is on brakes. Most EVs use a system called regenerative braking, where the electric motor slows the car down and converts that energy back into electricity to recharge the battery. Because of this, the physical brake pads and rotors are used much less frequently than in a petrol car. Many EV owners go two to three times longer between brake services, which adds up to a meaningful saving over the years.",
+      callout: {
+        type: "tip",
+        text: "If you are buying a used EV, ask for a battery health report from the dealer or have one performed by a qualified EV technician before you commit. A healthy battery should show at least 80 per cent state of health for a vehicle up to 5 years old.",
+      },
+    },
+    {
+      heading: "What to keep in mind when calculating your savings",
+      body: "Every driver's situation is different, and the actual savings you see will depend on a few key factors. The make and model of your EV matters, as some have higher servicing costs than others. Where you live affects tyre wear and service centre availability. How you drive, including how often you use fast charging versus home charging, can influence long-term battery health. Use our EV vs petrol calculator at ev-vs-petrol-calc.com to plug in your own numbers and get a personalised estimate based on your driving habits, location, and vehicle choices. It is free, built for Australian conditions, and updated regularly to reflect current fuel and electricity prices.",
+      callout: {
+        type: "warning",
+        text: "Not all mechanics are qualified to service electric vehicles. Always check that your chosen service centre has trained EV technicians, especially for anything beyond basic tyre and brake work. Using an unqualified mechanic could void your warranty.",
+      },
+    },
+  ],
+},
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
