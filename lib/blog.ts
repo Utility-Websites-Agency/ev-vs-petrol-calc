@@ -3198,6 +3198,85 @@ export const BLOG_POSTS: BlogPost[] = [
     },
   ],
 },
+  {
+  slug: "how-to-factor-in-government-incentives-when-comparing-ev-and",
+  title: "How to factor in government incentives when comparing EV and petrol costs",
+  excerpt: "Australian governments offer a range of rebates, exemptions and perks that can significantly change the maths when you compare an EV to a petrol car. Here is how to find them and plug them into your cost comparison.",
+  date: "December 28, 2026",
+  readTime: "7 min read",
+  category: "How-to",
+  tags: ["EV incentives", "government rebates", "stamp duty exemption", "FBT exemption", "EV calculator", "Australia"],
+  content: [
+    {
+      heading: "Why incentives matter more than most people realise",
+      body: "When people sit down to compare the cost of an electric vehicle against a petrol car, they usually look at the sticker price, fuel savings and maybe servicing. What often gets missed is the layer of government incentives sitting underneath all of that. In Australia, those incentives can be worth anywhere from a few hundred dollars to tens of thousands of dollars depending on which state you live in, how you buy the car and whether you use it for work. Ignoring them can make an EV look more expensive than it really is."
+    },
+    {
+      heading: "The main types of incentives available in Australia",
+      body: "Australian EV incentives fall into a handful of broad categories. It helps to understand each one before you start crunching numbers.",
+      list: [
+        "Purchase rebates: A direct reduction in the purchase price, paid by state or territory governments. For example, some states have offered lump-sum cash rebates of $2,000 to $3,500 for new EVs under a certain price cap.",
+        "Stamp duty exemptions or reductions: Several states waive or reduce stamp duty on new and used EVs. On a $60,000 car this can be worth $1,500 to $2,500 depending on your state.",
+        "Registration discounts: Some states offer reduced annual registration fees for EVs, saving you money every year you own the car.",
+        "FBT exemption for employer-provided EVs: If your employer provides an EV through a novated lease or as a company car, it may be fully exempt from Fringe Benefits Tax under federal rules, which can be a very large saving.",
+        "Federal luxury car tax threshold: EVs that are fuel-efficient attract a higher LCT threshold, meaning more expensive models escape the tax entirely.",
+        "Interest-free or low-rate loans: Some state programs have offered green car loans at below-market interest rates through participating lenders.",
+        "Charging infrastructure grants: Smaller programs exist to help households and businesses install charging infrastructure, reducing your setup costs."
+      ]
+    },
+    {
+      callout: {
+        type: "warning",
+        text: "Many state rebate programs have already closed or exhausted their funding pools. Always check the current status directly with your state revenue office or the relevant government website before factoring a rebate into your calculations. Do not assume a scheme that existed last year is still running."
+      }
+    },
+    {
+      heading: "How to find the incentives that apply to you",
+      body: "Because incentives differ by state and by buyer type, you need to do a small amount of research specific to your situation. Here is a straightforward process to follow.",
+      list: [
+        "Identify your state or territory and visit its revenue or transport authority website. Search for 'electric vehicle incentives' or 'green vehicle rebate'.",
+        "Check the federal government's website for the FBT exemption rules if you are considering a novated lease or a company car arrangement.",
+        "Ask your employer's fleet or salary packaging team whether they have set up an approved novated lease arrangement for EVs.",
+        "Contact the EV manufacturer or dealer directly. Dealers are usually well across current incentive programs because they affect sales.",
+        "Check the Electric Vehicle Council's incentive tracker, which aggregates national and state-level programs in one place.",
+        "If you are buying used, check whether any incentives extend to used EVs. Some stamp duty exemptions do, while cash rebates typically do not."
+      ]
+    },
+    {
+      heading: "Turning incentives into dollar figures for your comparison",
+      body: "Once you know which incentives apply, you need to convert them into a form you can plug into a cost comparison. The basic approach is to subtract one-off upfront incentives from the purchase price, and to annualise ongoing incentives so they are comparable to annual fuel and servicing costs.",
+      table: {
+        headers: ["Incentive type", "How to apply it in a comparison"],
+        rows: [
+          ["Cash rebate", "Subtract directly from the EV purchase price before calculating depreciation or monthly repayments"],
+          ["Stamp duty exemption", "Calculate what stamp duty would have been and subtract it from the EV's upfront cost"],
+          ["Registration discount", "Multiply the annual saving by the number of years you plan to own the car and add it to total EV savings"],
+          ["FBT exemption", "Work with your accountant or salary packaging provider to calculate the after-tax value of the arrangement for your income bracket"],
+          ["Low-rate loan", "Calculate the difference in total interest paid versus a standard car loan and count that as a saving over the loan term"],
+          ["Charging grant", "Subtract the grant value from your home charger installation cost"]
+        ]
+      }
+    },
+    {
+      heading: "Using our calculator with incentives factored in",
+      body: "Our EV vs petrol calculator lets you adjust the upfront purchase price manually, which is the simplest way to account for rebates and stamp duty exemptions. Here is the recommended approach. First, look up the drive-away price for the EV you are considering. Then subtract any cash rebate and any stamp duty saving from that figure. Enter the adjusted number as your EV purchase price in the calculator. For ongoing savings like registration discounts, use the annual savings field if available, or add those savings to the fuel saving estimate. For the FBT exemption, the calculation is more complex and we recommend using a dedicated novated lease calculator alongside ours, since the tax benefit depends heavily on your marginal tax rate and your employer's arrangement."
+    },
+    {
+      callout: {
+        type: "tip",
+        text: "If you are a business owner or employee considering a novated lease, the FBT exemption for eligible EVs is likely to be the single largest incentive available to you. For someone on a high marginal tax rate, it can be worth more than $10,000 per year. This one factor alone can flip the comparison decisively in favour of an EV, so it is worth getting a proper quote from a salary packaging provider."
+      }
+    },
+    {
+      heading: "A realistic example with incentives included",
+      body: "To show how this works in practice, consider a buyer in Victoria purchasing a mid-range EV with a drive-away price of $62,000. Without incentives, the upfront cost looks daunting compared to a $42,000 petrol equivalent. But after applying a stamp duty exemption worth approximately $2,480, the EV's effective purchase price drops to $59,520. If the buyer also uses a novated lease and qualifies for the FBT exemption, their after-tax cost of running the EV drops substantially further. Add in fuel savings of roughly $2,000 to $2,500 per year at current electricity prices versus petrol, plus lower servicing costs of perhaps $500 per year, and the total cost of ownership over five years can come out ahead of the petrol car even before the FBT benefit is counted. The point is that the headline sticker price is a poor guide. The real comparison happens after you have layered in all the applicable incentives."
+    },
+    {
+      heading: "Keep an eye on changing rules",
+      body: "EV incentive policy in Australia is still evolving. State programs come and go as funding is allocated and exhausted. The federal FBT exemption has already been adjusted once since it was introduced and could change again in future budgets. The best habit is to check the current status of any incentive before you make a purchase decision, and to use a calculator like ours that lets you input your own figures rather than relying on assumptions baked in by the tool. By doing that groundwork, you get a comparison that reflects your actual situation rather than a generalised average."
+    }
+  ]
+},
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
